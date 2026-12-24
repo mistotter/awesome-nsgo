@@ -27,9 +27,9 @@
 		"ja": "インプロセス Go バックエンド（CGO_ENABLED=0）を備え、Electron・WebView・JVM を使用しないクロスプラットフォームのネイティブデスクトップ IDE です。Islands のライト/ダークワークベンチ、60+ ファイル形式の Tree-sitter ハイライト、多言語 LSP/DAP、3-way マージ付き Git、nativeidea-server による SSH リモート開発、nativeext v1 C-ABI と Ed25519 署名によるネイティブプラグインに対応しています。",
 		"ko": "인프로세스 Go 백엔드(CGO_ENABLED=0)를 내장하고 Electron, WebView, JVM을 사용하지 않는 크로스 플랫폼 네이티브 데스크톱 IDE입니다. Islands 라이트/다크 워크벤치, 60+ 파일 형식의 Tree-sitter 하이라이팅, 다국어 LSP/DAP, 3-way 병합을 포함한 Git 워크플로, nativeidea-server 기반 SSH 원격 개발, nativeext v1 C-ABI 및 Ed25519 서명 네이티브 플러그인을 지원합니다."
 	},
+	"added": "2026-12-24T06:12:00Z",
 	"icon": {
 		"file": "nativeidea.webp"
 	},
-	"screenshot": "nativeidea.webp",
-	"added": "2026-12-24T06:12:00Z"
+	"screenshot": "nativeidea.webp"
 }
